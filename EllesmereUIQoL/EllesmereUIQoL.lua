@@ -114,6 +114,7 @@ qolFrame:SetScript("OnEvent", function(self)
     if EllesmereUI._applyUpgradeTooltips then EllesmereUI._applyUpgradeTooltips() end
     -- Dialog Keys (EllesmereUIQoL_DialogKeys.lua): nothing is built while off.
     if EllesmereUIDB.dialogKeys and EllesmereUI._applyDialogKeys then EllesmereUI._applyDialogKeys() end
+    if EllesmereUI._applyInviteDetails then EllesmereUI._applyInviteDetails() end
 
     ---------------------------------------------------------------------------
     -- Bonus roll confirmation. Addon-owned overlays intercept Roll/Pass clicks;

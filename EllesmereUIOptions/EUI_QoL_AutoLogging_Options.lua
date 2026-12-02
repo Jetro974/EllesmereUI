@@ -222,6 +222,24 @@ local function BuildAutoLoggingPage(pageName, parent, yOffset)
     end -- not IS_FOREVER
 
     ---------------------------------------------------------------------------
+    --  GROUP INVITES (runtime in EllesmereUIQoL_InviteDetails.lua)
+    ---------------------------------------------------------------------------
+    _, h = W:SectionHeader(parent, "GROUP INVITES", y); y = y - h
+    _, h = W:DualRow(parent, y,
+        { type    = "toggle",
+          text    = "Invite Details",
+          tooltip = "Shows the group that invites you under group invite windows, with each member's class, role and level and the free places, from your Group Finder searches.",
+          getValue = function() return EllesmereUI.QoLExtrasGet("inviteDetails") == true end,
+          setValue = function(v)
+              EllesmereUI.QoLExtrasSet("inviteDetails", v)
+              if EllesmereUI._applyInviteDetails then EllesmereUI._applyInviteDetails() end
+          end },
+        EllesmereUI.BlankRowCfg()
+    ); y = y - h
+
+    _, h = W:Spacer(parent, y, 20); y = y - h
+
+    ---------------------------------------------------------------------------
     --  LFG REMINDER (no dungeon teleports on WoW Forever: the section and the
     --  reminder runtime behind it do not exist there)
     ---------------------------------------------------------------------------
