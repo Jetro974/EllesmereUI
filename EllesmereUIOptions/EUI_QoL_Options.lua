@@ -2874,6 +2874,8 @@ initFrame:SetScript("OnEvent", function(self)
             end
             EllesmereUIDB.autoLogging = nil
             if _G._EUI_ResetUpgradeCalc then _G._EUI_ResetUpgradeCalc() end
+            EllesmereUI.QoLExtrasSet("inviteDetails", nil)
+            if EllesmereUI._applyInviteDetails then EllesmereUI._applyInviteDetails() end
             if _G._EBS_ResetCursor then _G._EBS_ResetCursor() end
             -- Battle Res and Bloodlust do not exist on WoW Forever.
             if _G._EUI_BattleRes_Reset then _G._EUI_BattleRes_Reset() end

@@ -1400,6 +1400,7 @@ local REFRESH_ADDON_STEPS = {
         if EllesmereUI._applyCrosshair then EllesmereUI._applyCrosshair() end
         if EllesmereUI._applySelfCombatText then EllesmereUI._applySelfCombatText() end
         if EllesmereUI._applyUpgradeTooltips then EllesmereUI._applyUpgradeTooltips() end
+        if EllesmereUI._applyInviteDetails then EllesmereUI._applyInviteDetails() end
         if EllesmereUI._applyFPSDisplay then
             EllesmereUI._applyFPSDisplay()
         elseif EllesmereUI._applySecondaryStats then
